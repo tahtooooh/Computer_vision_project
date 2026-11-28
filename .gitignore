@@ -1,0 +1,33 @@
+# Local environments and editor settings
+.venv*/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.env
+.env.*
+*.log
+
+# Original datasets, generated caches, private report, and experiment outputs
+/data/
+/data of patients/
+/training/
+/rapport/
+/results/
+/project/results/
+/project/data/raw/
+/project/data/processed/
+reproduction_sep/
+*.nii
+*.nii.gz
+*.dcm
+*.nrrd
+*.mha
+*.mhd
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.zip
